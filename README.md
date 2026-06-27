@@ -165,3 +165,10 @@ curl -X POST http://localhost:3000/bfhl \
 - **Backend**: Node.js, Express, Helmet, CORS
 - **Frontend**: React 18, Vite, Tailwind CSS 3
 - **Testing**: Jest, Supertest
+
+
+- Made by: 
+Gurnoor Partap Singh Bhogal
+Roll Number: 2310991833
+B.E. CSE 4th Year
+Chitkara University, Punjab
